@@ -1,0 +1,39 @@
+/* =========================
+   FASIL PORTFOLIO
+   Main Stylesheet
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #101014;
+    --surface: #1b1b23;
+    --primary: #c5a3ff;
+    --text: #ffffff;
+    --muted: #a5a5b5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
