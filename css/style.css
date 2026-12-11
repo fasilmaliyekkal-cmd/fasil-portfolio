@@ -625,3 +625,67 @@ footer {
         justify-content: center;
     }
 }
+/* =========================
+   EDUCATION SECTION
+========================= */
+
+.education-section {
+    background: #14131a;
+}
+
+.education-section h2 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 45px;
+}
+
+.education-section h2 span {
+    color: var(--primary);
+}
+
+.education-timeline {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.education-card {
+    background: var(--surface);
+    padding: 28px;
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateX(8px);
+    border-color: #ffffff;
+}
+
+.education-year {
+    color: var(--primary);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.education-card h3 {
+    color: var(--white);
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.education-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.education-status {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    background: #c5a3ff18;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
