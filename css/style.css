@@ -217,7 +217,55 @@ footer {
 
 /* SELECTION */
 
+
 ::selection {
     background: var(--primary);
     color: #101014;
+}
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 5%;
+        width: 90%;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+
+        padding: 25px;
+        background: var(--surface);
+        border: 1px solid #35313e;
+        border-radius: 12px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
 }
