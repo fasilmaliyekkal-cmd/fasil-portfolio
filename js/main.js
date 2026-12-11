@@ -77,3 +77,30 @@ function typeEffect() {
 if (typingText) {
     typeEffect();
 }
+// SCROLL REVEAL ANIMATION
+
+const revealElements = document.querySelectorAll(
+    "section, .skill-card, .project-card, .education-card, .certificate-card"
+);
+
+revealElements.forEach((element) => {
+    element.classList.add("reveal");
+});
+
+const revealObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+        }
+
+    });
+
+}, {
+    threshold: 0.15
+});
+
+revealElements.forEach((element) => {
+    revealObserver.observe(element);
+});
