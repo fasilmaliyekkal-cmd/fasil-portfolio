@@ -269,3 +269,92 @@ footer {
     }
 
 }
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    position: relative;
+    background: #14131a;
+}
+
+.section-label {
+    color: var(--primary);
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-content h2 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 30px;
+}
+
+.about-content h2 span {
+    color: var(--primary);
+}
+
+.about-content > p:not(.section-label) {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 18px;
+    max-width: 750px;
+}
+
+/* PERSONAL DETAILS */
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.about-details div {
+    background: var(--surface);
+    padding: 22px;
+    border: 1px solid #302b3b;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.about-details div:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+}
+
+.about-details span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.about-details h3 {
+    color: var(--white);
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .about-details {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .about-content > p:not(.section-label) {
+        font-size: 14px;
+    }
+
+}
