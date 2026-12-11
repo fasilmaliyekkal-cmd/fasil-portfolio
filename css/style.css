@@ -776,6 +776,25 @@ footer {
     margin: 0 auto 30px;
     line-height: 1.9;
 }
+/* PROJECT LINKS */
+
+.project-links {
+    margin-top: 25px;
+}
+
+.project-links a {
+    display: inline-block;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project-links a:hover {
+    color: var(--white);
+    transform: translateX(5px);
+}
 
 .resume-section .btn {
     display: inline-block;
